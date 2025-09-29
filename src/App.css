@@ -1,18 +1,17 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+body{
+    font-family: "Monsterrat", sans-serif;
+    background-color: #0B1D26;
+    color: #FFFF;
 }
-
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
@@ -21,18 +20,74 @@
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: white;}
+
+header{
+    position: absolute;
+    width: 100%;
+    margin-top: 64px;
 }
 
-.App-link {
-  color: #61dafb;
+.container{
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+}
+header ul{
+    gap: 40px;
+}
+header ul li{
+    list-style: none;
+}
+/* banner start*/
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: url('./components/imgs/imgForReact.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.banner .title_container{
+    max-width: 700px;
+    width: 90%;
+    margin: 20px 0;
+
+}
+.banner .title_container .title{
+    align-items: center;
+    width: 30%;
+    color: rgb(235, 235, 135);
+}
+.banner .title_container .title .line{
+    width: 72px;
+    height: 2px;
+    background-color: rgb(243, 243, 136);
+}
+
+.banner .title_container h1{
+    font-family: "Playfair Display";
+    font-size: 62px;
+}
+.banner .gradient{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(0deg, #0B1D26 20%, #0b1d2600 100%);
+
+}
+
+
+
+.button{
+    color:rgb(243, 243, 136) ;
 }
