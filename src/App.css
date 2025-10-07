@@ -88,6 +88,99 @@ header ul li{
 
 
 
+
 .button{
     color:rgb(243, 243, 136) ;
+}
+.container2 h2{
+    margin-left: 30%;
+    font-size: 37px;
+    font-family: "Playfair Display";
+    margin-top: 20px;
+    
+}
+.container2 p{
+    width: 50%;
+    margin-left: 30%;
+    margin-top: 30px;
+   
+}
+.container2 .p1  {
+    color: rgb(243, 243, 136);
+    font-size: 17px;
+    margin-left: 42%;
+    margin-top: -11px;
+}
+.container2 .line {
+     width: 72px;
+    height: 2px;
+    background-color: rgb(243, 243, 136);
+    margin-left: 30%;
+}
+.cn3 img{
+    margin-left: -600px;
+    margin-top: 200px;
+
+}
+.cn3{
+    margin-left: 60%;
+   
+}
+.cn3 img{
+    margin-left: -1050px;
+}
+
+ .p2{
+    margin-left: 120px;
+    width: 100px;
+    color:rgb(243, 243, 136) ;
+    font-size: 17px;
+    
+    margin-top: -20px;}
+
+.cn3 h2{
+    font-size: 37px;
+    font-family: "Playfair Display";
+}
+
+
+.line2{ 
+    
+    margin-top: 390px;
+     width: 72px;
+    height: 2px;
+    background-color: rgb(243, 243, 136);
+    margin-left: 0%;
+}
+
+
+
+.cn3 img{
+    margin-left: px;
+    margin-top: 200px;
+
+}
+.cn4{
+    margin-top: 210px;
+}
+.cn4 .p3{
+    margin-top: 210px;
+     width: 50%;
+    margin-left: 30%;
+    font-size: 17px;
+    color: rgb(243, 243, 136);
+
+}
+.cn4 h2{
+    font-size: 37px;
+    font-family: "Playfair Display";
+    max-width: 350px;
+    margin-left: 30%;
+}
+.cn4 p{
+    max-width:50%;
+    margin-left: 30%;
+}
+.re{
+    margin-left: 28%;
 }

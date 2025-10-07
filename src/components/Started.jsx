@@ -4,11 +4,11 @@ import start from "./imgs/start.jpg";
 
 export default function Started() {
   return (
-    <Row className="container">
+    <Row className="container2">
       <Col span={12}>
         <div>
           <div className="line"></div>
-          <p>Get Started</p>
+          <p className="p1"> GET STARTED</p>
           <h2>What level of hiker are you?</h2>
           <p>
             Determining what level of hiker you are can be an important tool
@@ -18,8 +18,8 @@ export default function Started() {
             you – novice, moderate, advanced moderate, expert, or expert
             backpacker?{" "}
           </p>
-          <Button style={{ paddingLeft: '0' }} className='button' type="link">read more</Button>
-          <ArrowRightOutlined/>
+          <Button style={ { marginTop: '20px',marginLeft:'30%', color: 'rgb(243, 243, 136)', }} className='button' type="link">read more</Button>
+              <ArrowRightOutlined  style={{color: 'rgb(243, 243, 136)'}}/>
         </div>
       </Col>
       <Col span={12}>
